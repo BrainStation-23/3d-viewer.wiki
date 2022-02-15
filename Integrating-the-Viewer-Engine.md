@@ -2,7 +2,7 @@ It's possible to embed the Online 3D Viewer Engine in your website to visualize 
 
 # Basics
 
-Get Start with index.html and create a div with class name  bs__root.
+Get Start with index.html and create a div with id name  bs__root in body.
 
 ```
 <div id="bs__root"></div>
