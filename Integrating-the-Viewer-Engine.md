@@ -110,8 +110,6 @@ After adding this you can view 3D viewer in live server
 | zoomMax  | Default Maximum zoom limit  |  True | 50 | 100 |
 | zoomMin  | Default minimum zoom limit  |  True | 0 | -10 |
 | defaultbg  | If there have no bgColor array then its show a default color  |  False | 'green' | 'black' |
-| bgColor  | A list for the plane background color.  |  False | ['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"] | ['black', "pink", "#8B9298", "#3888FD", "red", "#FFC107"] |
-| bgTexture  | A list for the texture background color  |  False | [Object List](https://raw.githubusercontent.com/Siam456/FT_Filees/main/redmi%20image/obj%20array.txt) | [Object List](https://raw.githubusercontent.com/Siam456/FT_Filees/main/redmi%20image/obj%20array.txt) |
 | htmlRotationSpeedMin  | Minimum rotation speed  |  False | -100 | -150 |
 | htmlRotationSpeedMax  | Maximum rotation speed  |  False | 100 | 150 |
 | htmlRotationSpeedStep  | In HTML input range we need to set steps. This is for Rotation speed input’s step  |  False | 5 | 10 |
