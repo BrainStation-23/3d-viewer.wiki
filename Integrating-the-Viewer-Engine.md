@@ -5,7 +5,7 @@ It's possible to embed the Online 3D Viewer Engine in your website to visualize 
 Get Start with index.html and create a div with id name  bs__root in body.
 
 ```js
-<div id="bs__root"></div>
+<div id="bs__3D_viewer_root"></div>
 ```
 
 # Embed with helper function
@@ -29,7 +29,7 @@ Then you need a controller object named mainControllerValue which can help you t
 <script>
 
         let mainControllerValue = {
-            mainHaeding: '3D viewer',
+            mainHeading: '3D viewer',
             assetLink: 'https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf',
             controllerVisibility: true,
             rotation: 10,
@@ -39,7 +39,7 @@ Then you need a controller object named mainControllerValue which can help you t
             zoomMin: 10,
             defaultbg: 'green',
             bgColor: ['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"],
-            bgTexrute: [
+            bgTexture: [
                 {
                     texture_ft: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_ft.jpg",
                     texture_bk: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_bk.jpg",
@@ -70,13 +70,13 @@ Then you need a controller object named mainControllerValue which can help you t
             htmlRotationSpeedStep: 5,
             htmlRotationSpeedDefaultValue: 10,
 
-            htmlRotationtopLimiteMin: 1.6,
-            htmlRotationtopLimiteMax: 3.2,
-            htmlRotationBottonLimiteMin: 0,
-            htmlRotationBottonLimiteMax: 1.6,
-            htmlRotationLimiteStep: 0.2,
-            htmlRotationtopLimiteDefaultValue: 3.1,
-            htmlRotationBottonLimiteDefaultValue: 0,
+            htmlRotationtopLimitMin: 1.6,
+            htmlRotationtopLimitMax: 3.2,
+            htmlRotationBottonLimitMin: 0,
+            htmlRotationBottonLimitMax: 1.6,
+            htmlRotationLimitStep: 0.2,
+            htmlRotationtopLimitDefaultValue: 3.1,
+            htmlRotationBottonLimitDefaultValue: 0,
 
             htmlZoomInMin: -10,
             htmlZoomInMax: 10,
@@ -101,7 +101,7 @@ After adding this you can view 3D viewer in live server
 
 | Prop name  | Description | Default value | Example values |
 | ------------- | ------------- | ------------- | ------------- |
-| assetLink  | A link for the cloud 3D model.  | [Model Link](https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf) |  [Model Link](https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf) |
+| assetLink  | A link for the cloud 3D model.  | https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf |  https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf |
 | controllerVisibility  |  It is a Boolean attribute to visible functionalities or not.  | true | false|
 | Rotation | This is the default value for auto rotation speed  | 10 | 20 |
 | maxAngleForOrbit  | Max Angle for Orbit rotation along the x axis  | 3.4 | 2*3.4 |
