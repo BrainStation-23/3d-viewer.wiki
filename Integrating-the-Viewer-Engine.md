@@ -25,7 +25,11 @@ Then you have to create an importmap script with three.module.js cdn.
 
 Then you need a controller object named mainControllerValue which can help you to control every function’s value.
 
-    let mainControllerValue = {
+```
+<script>
+
+        let mainControllerValue = {
+            mainHaeding: '3D viewer',
             assetLink: 'https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf',
             controllerVisibility: true,
             rotation: 10,
@@ -81,7 +85,10 @@ Then you need a controller object named mainControllerValue which can help you t
             zoomStape: 2,
             htmlZoomInDefaultValue: 10,
             htmlZoomOutDefaultValue: 50,
-     }
+        }
+
+</script>
+```
 
 Then you need to add the main script file. With the proper source. Like:
 ```
