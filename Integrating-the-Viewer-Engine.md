@@ -2,10 +2,10 @@ It's possible to embed the Online 3D Viewer Engine in your website to visualize 
 
 # Basics
 
-Get Start with index.html and create a div with id name  bs__root in body.
+Get Start with index.html and create a div with id name bs_3D_viewer_root in body.
 
 ```js
-<div id="bs__3D_viewer_root"></div>
+<div id="bs_3D_viewer_root"></div>
 ```
 
 # Embed with helper function
@@ -107,9 +107,11 @@ After adding this you can view 3D viewer in live server
 | rotation | This is the default value for auto rotation speed  |  True | 10 | 20 |
 | maxAngleForOrbit  | Max Angle for Orbit rotation along the x axis  |  False | 3.4 | 2*3.4 |
 | minAngleForOrbit  | Min Angle for Orbit rotation along the x axis  |  False | 0 | 0 |
-| zoomMax  | Default Maximum zoom limit  |  True | 50 | 100 |
-| zoomMin  | Default minimum zoom limit  |  True | 0 | -10 |
-| defaultbg  | If there have no bgColor array then its show a default color  |  False | 'green' | 'black' |
+| zoomMax  | Default Maximum zoom limit  |  false | 50 | 100 |
+| zoomMin  | Default minimum zoom limit  |  false | 0 | -10 |
+| defaultbg  | If there have no bgColor array then its show a default color  |  True | 'green' | 'black' |
+| bgColor  | A list for the plane background color.  |  False | ['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"] | ['black', "pink", "#8B9298", "#3888FD", "red", "#FFC107"] |
+| bgTexture  | A list for the texture background color  |  False | [Object List](https://raw.githubusercontent.com/Siam456/FT_Filees/main/redmi%20image/obj%20array.txt) | [Object List](https://raw.githubusercontent.com/Siam456/FT_Filees/main/redmi%20image/obj%20array.txt) |
 | htmlRotationSpeedMin  | Minimum rotation speed  |  False | -100 | -150 |
 | htmlRotationSpeedMax  | Maximum rotation speed  |  False | 100 | 150 |
 | htmlRotationSpeedStep  | In HTML input range we need to set steps. This is for Rotation speed input’s step  |  False | 5 | 10 |
