@@ -4,7 +4,7 @@ It's possible to embed the Online 3D Viewer Engine in your website to visualize 
 
 Get Start with index.html and create a div with id name  bs__root in body.
 
-```js
+```
 <div id="bs__root"></div>
 ```
 
