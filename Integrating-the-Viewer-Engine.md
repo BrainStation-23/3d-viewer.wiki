@@ -85,7 +85,7 @@ Then you need a controller object named mainControllerValue which can help you t
 
 Then you need to add the main script file. With the proper source. Like:
 ```
-<script type="module" src="https://cdn.jsdelivr.net/gh/moshiuzzaman/CDN@master/three.min.0.0.js"></script>
+<script type="module" src=""></script>
 ```
 
 After adding this you can view 3D viewer in live server
