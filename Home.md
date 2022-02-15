@@ -10,4 +10,4 @@ Online 3D Viewer builds up with:
 # Contribution
 These documents help you start with the developer environment.
 * [Contribution Guidelines.](https://github.com/Studio-23-xyz/3d-viewer/wiki/Contribution-Guidelines)
-* [Implement a New Importer.](https://github.com/Studio-23-xyz/3d-viewer/wiki/Editing-Implement-a-New-Importer)
+* [Implement a New Importer.](https://github.com/Studio-23-xyz/3d-viewer/wiki/Implement-a-New-Importer)
