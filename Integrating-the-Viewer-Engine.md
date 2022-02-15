@@ -32,12 +32,13 @@ Then you need a controller object named mainControllerValue which can help you t
             mainHeading: '3D viewer',
             assetLink: 'https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf',
             controllerVisibility: true,
-            rotation: 10,
+            rotation: true,
             maxAngleForOrbit: 3.4,
             minAngleForOrbit: 0,
+            zoom: true,
             zoomMax: 50,
             zoomMin: 10,
-            defaultbg: 'green',
+            defaultbg: 'skyblue',
             bgColor: ['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"],
             bgTexture: [
                 {
@@ -65,26 +66,26 @@ Then you need a controller object named mainControllerValue which can help you t
                     texture_lf: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/zeus_lf.jpg"
                 },
             ],
-            htmlRotationSpeedMin: -100,
-            htmlRotationSpeedMax: 100,
-            htmlRotationSpeedStep: 5,
-            htmlRotationSpeedDefaultValue: 10,
+            rotationSpeedMin: -100,
+            rotationSpeedMax: 100,
+            rotationSpeedStep: 5,
+            rotationSpeedDefaultValue: 10,
 
-            htmlRotationtopLimitMin: 1.6,
-            htmlRotationtopLimitMax: 3.2,
-            htmlRotationBottonLimitMin: 0,
-            htmlRotationBottonLimitMax: 1.6,
-            htmlRotationLimitStep: 0.2,
-            htmlRotationtopLimitDefaultValue: 3.1,
-            htmlRotationBottonLimitDefaultValue: 0,
+            rotationtopLimitMin: 1.6,
+            rotationtopLimitMax: 3.2,
+            rotationBottonLimitMin: 0,
+            rotationBottonLimitMax: 1.6,
+            rotationLimitStep: 0.2,
+            rotationtopLimitDefaultValue: 3.1,
+            rotationBottonLimitDefaultValue: 0,
 
-            htmlZoomInMin: -10,
-            htmlZoomInMax: 10,
-            htmlZoomOutMin: 50,
-            htmlZoomOutMax: 90,
+            zoomInMin: -10,
+            zoomInMax: 10,
+            zoomOutMin: 50,
+            zoomOutMax: 90,
             zoomStape: 2,
-            htmlZoomInDefaultValue: 10,
-            htmlZoomOutDefaultValue: 50,
+            zoomInDefaultValue: 10,
+            zoomOutDefaultValue: 50,
         }
 
 </script>
@@ -99,37 +100,275 @@ After adding this you can view 3D viewer in live server
 
 ## In Controller Object, Here:
 
-| Prop name  | Description | Required | Default value | Example values |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| mainHeading  |  To set heading on the top  |  False | 3D Viewer | any thing |
-| assetLink  | A link for the cloud 3D model.  |  True | https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf |  https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf |
-| controllerVisibility  |  It is a Boolean attribute to visible functionalities or not.  |  False | true | false|
-| rotation | This is the default value for auto rotation speed  |  True | 10 | 20 |
-| maxAngleForOrbit  | Max Angle for Orbit rotation along the x axis  |  False | 3.4 | 2*3.4 |
-| minAngleForOrbit  | Min Angle for Orbit rotation along the x axis  |  False | 0 | 0 |
-| zoomMax  | Default Maximum zoom limit  |  false | 50 | 100 |
-| zoomMin  | Default minimum zoom limit  |  false | 0 | -10 |
-| defaultbg  | If there have no bgColor array then its show a default color  |  True | 'green' | 'black' |
-| bgColor  | A list for the plane background color.  |  False | ['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"] | ['black', "pink", "#8B9298", "#3888FD", "red", "#FFC107"] |
-| bgTexture  | A list for the texture background color  |  False | [Object List](https://raw.githubusercontent.com/Siam456/FT_Filees/main/redmi%20image/obj%20array.txt) | [Object List](https://raw.githubusercontent.com/Siam456/FT_Filees/main/redmi%20image/obj%20array.txt) |
-| htmlRotationSpeedMin  | Minimum rotation speed  |  False | -100 | -150 |
-| htmlRotationSpeedMax  | Maximum rotation speed  |  False | 100 | 150 |
-| htmlRotationSpeedStep  | In HTML input range we need to set steps. This is for Rotation speed input’s step  |  False | 5 | 10 |
-| htmlRotationSpeedDefaultValue  | Rotation default value for html  |  False | 10 | 15 |
-| htmlRotationtopLimitMin  | HTML range top limit Minimum value  |  False | 1.6 | 1.6 |
-| htmlRotationtopLimitMax  | HTML range top limit Maximum value  |  False | 3.2 | 2*3.2 |
-| htmlRotationBottonLimitMin  | HTML range Bottom limit Minimum value  |  False | 0 | 0 |
-| htmlRotationBottonLimitMax  | HTML range Bottom limit Maximum value  |  False | 1.6 | 1.6 |
-| htmlRotationLimitStep  | Steps for rotation range value  |  False | 0.2 | 0.4 |
-| htmlRotationtopLimitDefaultValue  | Default value for top Limite  |  False | 3.1 | 2*3.2 |
-| htmlRotationBottonLimitDefaultValue  | Default value for bottom Limite  |  False | 0 | 0 |
-| htmlZoomInMin   | Minimum value for the zoom in range  |  False | -10 | -20 |
-| htmlZoomInMax   | Maximum value for the zoom in range  |  False | 10 | 20 |
-| htmlZoomOutMin | Minimum value for the zoom Out range  |  False | 50 | 40 |
-| htmlZoomOutMax | Maximum value for the zoom Out range  |  False | 90 | 100 |
-| zoomStape | Zoom In/Out range’s steps  |  False | 2 | 5 |
-| htmlZoomInDefaultValue | Default value for the zoom In range  |  False | 10 | 0 |
-| htmlZoomOutDefaultValue | Default value for the zoom Out range  |  False | 50 | 40 |
+<table>
+<tr>
+<th>property name</th>
+<th>Description</th>
+<th>Required </th>
+<th> Default value</th>
+<th> Example value</th>
+</tr>
+<tr>
+
+<td>mainHeading</td>
+<td>To set heading on the top</td>
+<td> False </td>
+<td>3D Viewer</td>
+<td>Any Heading</td>
+</tr>
+
+
+<tr>
+<td>assetLink </td>
+<td>A link for the cloud 3D model</td>
+<td>True </td>
+<td>https://threejsfundamentals.org/
+threejs/resources/models
+/cartoon_lowpoly_small_city_free_pack/scene.gltf</td>
+<td>.fbx, .obj, .gltf/.glf file link</td>
+</tr>
+
+<tr>
+<td>controllerVisibility</td>
+<td>It is a Boolean attribute to visible functionalities or not.</td>
+<td> False</td>
+<td>true</td>
+<td>false</td>
+</tr>
+
+<tr>
+<td>rotation</td>
+<td>Enable/disable auto rotation</td>
+<td> True</td>
+<td>true</td>
+<td>false</td>
+</tr>
+
+<tr>
+<td>maxAngleForOrbit</td>
+<td>Max Angle for Orbit rotation along the x axis</td>
+<td> False</td>
+<td>3.4</td>
+<td>2*3.4</td>
+</tr>
+
+<tr>
+<td>minAngleForOrbit</td>
+<td>Min Angle for Orbit rotation along the x axis</td>
+<td> False</td>
+<td>0</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>zoom</td>
+<td>Enable/disable Zoom</td>
+<td> True</td>
+<td>true</td>
+<td>false</td>
+</tr>
+
+<tr>
+<td>zoomMax</td>
+<td>Default Maximum zoom limit</td>
+<td> False</td>
+<td>50</td>
+<td>100</td>
+</tr>
+
+<tr>
+<td>zoomMin</td>
+<td>Default minimum zoom limit</td>
+<td> False</td>
+<td>0</td>
+<td>-10</td>
+</tr>
+
+<tr>
+<td>zoomMin</td>
+<td>Default minimum zoom limit</td>
+<td> False</td>
+<td>0</td>
+<td>-10</td>
+</tr>
+
+<tr>
+<td>defaultbg</td>
+<td>Default background color</td>
+<td> True</td>
+<td>'skyblue'</td>
+<td>'red'</td>
+</tr>
+
+<tr>
+<td>bgColor</td>
+<td>A list for the plane background color.</td>
+<td> False</td>
+<td>['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"]</td>
+<td>['black', "pink", "#8B9298", "#3888FD", "red", "#FFC107"]</td>
+</tr>
+
+<tr>
+<td>bgTexture</td>
+<td>A list for the texture background color</td>
+<td> False</td>
+<td>Object List</td>
+<td>Object List</td>
+</tr>
+
+<tr>
+<td>rotationSpeedMin</td>
+<td>Minimum rotation speed</td>
+<td> False</td>
+<td>-100</td>
+<td>-150</td>
+</tr>
+
+<tr>
+<td>rotationSpeedMax</td>
+<td>Maximum rotation speed</td>
+<td> False</td>
+<td>100</td>
+<td>150</td>
+</tr>
+
+<tr>
+<td>rotationSpeedStep</td>
+<td>In HTML input range we need to set steps. This is for Rotation speed input’s step</td>
+<td> False</td>
+<td>5</td>
+<td>10</td>
+</tr>
+
+<tr>
+<td>rotationSpeedDefaultValue</td>
+<td>Rotation default value.</td>
+<td> False</td>
+<td>10</td>
+<td>15</td>
+</tr>
+
+<tr>
+<td>rotationtopLimitMin</td>
+<td>HTML range top limit Maximum value</td>
+<td> False</td>
+<td>1.6</td>
+<td>1.6</td>
+</tr>
+
+<tr>
+<td>rotationtopLimitMax</td>
+<td>HTML range top limit Maximum value</td>
+<td> False</td>
+<td>3.2</td>
+<td>2*3.2</td>
+</tr>
+
+<tr>
+<td>rotationBottonLimitMin</td>
+<td>HTML range Bottom limit Minimum value</td>
+<td> False</td>
+<td>0</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>rotationBottonLimitMax</td>
+<td>HTML range Bottom limit Maximum value</td>
+<td> False</td>
+<td>1.6</td>
+<td>1.6</td>
+</tr>
+
+<tr>
+<td>rotationLimitStep</td>
+<td>Steps for rotation range value</td>
+<td> False</td>
+<td>0.2</td>
+<td>0.4</td>
+</tr>
+
+<tr>
+<td>rotationtopLimitDefaultValue</td>
+<td>Default value for top Limite</td>
+<td> False</td>
+<td>3.1</td>
+<td>2*3.2</td>
+</tr>
+
+<tr>
+<td>rotationBottonLimitDefaultValue</td>
+<td>Default value for bottom Limite</td>
+<td> False</td>
+<td>0</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>zoomInMin</td>
+<td>Minimum value for the zoom in range</td>
+<td> False</td>
+<td>-10</td>
+<td>-20</td>
+</tr>
+
+<tr>
+<td>zoomInMax</td>
+<td>Maximum value for the zoom in range</td>
+<td> False</td>
+<td>10</td>
+<td>20</td>
+</tr>
+
+<tr>
+<td>zoomOutMin</td>
+<td>Minimum value for the zoom Out range</td>
+<td> False</td>
+<td>50</td>
+<td>40</td>
+</tr>
+
+<tr>
+<td>zoomOutMax</td>
+<td>Maximum value for the zoom Out range</td>
+<td> False</td>
+<td>90</td>
+<td>100</td>
+</tr>
+
+<tr>
+<td>zoomOutMin</td>
+<td>Minimum value for the zoom Out range</td>
+<td> False</td>
+<td>50</td>
+<td>40</td>
+</tr>
+
+<tr>
+<td>zoomStape</td>
+<td>Zoom In/Out range’s steps</td>
+<td> False</td>
+<td>2</td>
+<td>5</td>
+</tr>
+
+<tr>
+<td>zoomInDefaultValue</td>
+<td>Default value for the zoom In range</td>
+<td> False</td>
+<td>0</td>
+<td>10</td>
+</tr>
+
+<tr>
+<td>zoomOutDefaultValue</td>
+<td>Default value for the zoom Out range</td>
+<td> False</td>
+<td>50</td>
+<td>40</td>
+</tr>
+
+</table>
 
 
 
