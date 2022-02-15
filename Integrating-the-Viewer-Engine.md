@@ -4,15 +4,15 @@ It's possible to embed the Online 3D Viewer Engine in your website to visualize 
 
 Get Start with index.html and create a div with id name  bs__root in body.
 
-```
+```js
 <div id="bs__root"></div>
-```
+```js
 
 # Embed with helper function
 
 Then you have to create an importmap script with three.module.js cdn.
 
-```
+```js
 <script type="importmap">
     {
         "imports": {
@@ -20,12 +20,12 @@ Then you have to create an importmap script with three.module.js cdn.
         }
     }
 </script>
-```
+```js
 
 
 Then you need a controller object named mainControllerValue which can help you to control every function’s value.
 
-```
+```js
 <script>
 
         let mainControllerValue = {
@@ -88,12 +88,12 @@ Then you need a controller object named mainControllerValue which can help you t
         }
 
 </script>
-```
+```js
 
 Then you need to add the main script file. With the proper source. Like:
-```
+```js
 <script type="module" src="https://cdn.jsdelivr.net/gh/moshiuzzaman/CDN@master/three.min.0.2.js"></script>
-```
+```js
 
 After adding this you can view 3D viewer in live server
 
