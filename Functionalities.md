@@ -15,6 +15,7 @@
 - **Import Files**
      - Import file from Pc’s local disk by uploading or drag and drop file into input field to view it.
      - Enter asset’s cloud link to view it.
+
 -**Snapshot:** Take model's snapshot by clicking the camera button on canvas.
 -**Full window:** click to view model in full window.
 
