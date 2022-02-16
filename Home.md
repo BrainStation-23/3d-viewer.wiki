@@ -5,7 +5,7 @@ Online 3D Viewer builds up with:
 * Functionalities: [See Functionalities](https://github.com/Studio-23-xyz/3d-viewer/wiki/Functionalities)
 
 # Get Started
-* [Integrating the Viewer Engine.](https://github.com/Studio-23-xyz/3d-viewer/wiki/Integrating-the-Viewer-Engine)
+* [Integrating the Viewer Engine.](https://github.com/Studio-23-xyz/3d-viewer/wiki/Quick-Starter-Guide)
 
 # Contribution
 These documents help you start with the developer environment.
