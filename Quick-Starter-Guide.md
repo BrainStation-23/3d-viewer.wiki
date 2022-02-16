@@ -197,7 +197,7 @@ threejs/resources/models
 </tr>
 
 <tr>
-<td>rotationBottomLimitDefaultValue</td>
+<td>rotationBottomLimitDefault</td>
 <td>Default value for bottom Limite</td>
 <td> False</td>
 <td>0</td>
