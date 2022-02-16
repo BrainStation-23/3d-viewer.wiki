@@ -1,16 +1,16 @@
-It's possible to embed the Online 3D Viewer Engine in your website to visualize 3D models.
+It's so easy to embed the Online 3D Viewer Engine in your website to visualize 3D models.
 
-# Basics
+### Step 1 :- Add basic div
 
-Get Start with index.html and create a div with id name bs_3D_viewer_root in body.
+Get Start with index.html and create a div with id name bs_3D_viewer_root in where you add this 3D-viewer.
 
 ```js
 <div id="bs_3D_viewer_root"></div>
 ```
 
-# Embed with helper function
+### Step 2 :- Embed helper function
 
-Then you have to create an importmap script with three.module.js cdn.
+Then you have to create an importmap script with three.module.js CDN before ending body tag.
 
 ```js
 <script type="importmap">
@@ -22,81 +22,28 @@ Then you have to create an importmap script with three.module.js cdn.
 </script>
 ```
 
-
+### Step 3 :- Add controller object
 Then you need a controller object named mainControllerValue which can help you to control every function’s value.
 
 ```js
 <script>
 
         let mainControllerValue = {
-            mainHeading: '3D viewer',
             assetLink: 'https://threejsfundamentals.org/threejs/resources/models/cartoon_lowpoly_small_city_free_pack/scene.gltf',
-            controllerVisibility: true,
             rotation: true,
-            maxAngleForOrbit: 3.4,
-            minAngleForOrbit: 0,
             zoom: true,
-            zoomMax: 50,
-            zoomMin: 10,
             defaultbg: 'skyblue',
-            bgColor: ['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"],
-            bgTexture: [
-                {
-                    texture_ft: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_ft.jpg",
-                    texture_bk: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_bk.jpg",
-                    texture_up: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_up.jpg",
-                    texture_dn: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_dn.jpg",
-                    texture_rt: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_rt.jpg",
-                    texture_lf: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/tropic_lf.jpg"
-                },
-                {
-                    texture_ft: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/arid2_ft.jpg",
-                    texture_bk: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/arid2_bk.jpg",
-                    texture_up: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/arid2_up.jpg",
-                    texture_dn: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/arid2_dn.jpg",
-                    texture_rt: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/arid2_rt.jpg",
-                    texture_lf: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/arid2_lf.jpg"
-                },
-                {
-                    texture_ft: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/zeus_ft.jpg",
-                    texture_bk: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/zeus_bk.jpg",
-                    texture_up: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/zeus_up.jpg",
-                    texture_dn: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/zeus_dn.jpg",
-                    texture_rt: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/zeus_rt.jpg",
-                    texture_lf: "https://raw.githubusercontent.com/Siam456/FT_Filees/main/backgroundTexture/zeus_lf.jpg"
-                },
-            ],
-            rotationSpeedMin: -100,
-            rotationSpeedMax: 100,
-            rotationSpeedStep: 5,
-            rotationSpeedDefaultValue: 10,
-
-            rotationtopLimitMin: 1.6,
-            rotationtopLimitMax: 3.2,
-            rotationBottonLimitMin: 0,
-            rotationBottonLimitMax: 1.6,
-            rotationLimitStep: 0.2,
-            rotationtopLimitDefaultValue: 3.1,
-            rotationBottonLimitDefaultValue: 0,
-
-            zoomInMin: -10,
-            zoomInMax: 10,
-            zoomOutMin: 50,
-            zoomOutMax: 90,
-            zoomStape: 2,
-            zoomInDefaultValue: 10,
-            zoomOutDefaultValue: 50,
         }
 
 </script>
 ```
-
+### Step 4 :- Add main script file.
 Then you need to add the main script file. With the proper source. Like:
 ```js
 <script type="module" src="https://cdn.jsdelivr.net/gh/moshiuzzaman/CDN@master/three.min.0.2.js"></script>
 ```
 
-After adding this you can view 3D viewer in live server
+***After adding all of steps code you can view 3D viewer in live server***
 
 ## In Controller Object, Here:
 
