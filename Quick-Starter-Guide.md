@@ -1,3 +1,4 @@
+# Setup
 It's so easy to embed the Online 3D Viewer Engine in your website to visualize 3D models.
 
 ### Step 1 :- Add basic div
@@ -45,7 +46,7 @@ Then you need to add the main script file. With the proper source. Like:
 
 ***After adding all of steps code you can view 3D viewer in live server***
 
-## In Controller Object, Here:
+# In Controller Object, Here:
 
 <table>
 <tr>
