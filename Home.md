@@ -1,6 +1,6 @@
 # Basic
 Online 3D Viewer builds up with:
-* Engine: A library to import 3D model formats, and visualize them.
+* Engine: A library to import 3D model formats and visualize them.
 * Website: [Live site Link](https://studio-23-xyz.github.io/3d-viewer/).
 * Functionalities: [See Functionalities](https://github.com/Studio-23-xyz/3d-viewer/wiki/Functionalities)
 
