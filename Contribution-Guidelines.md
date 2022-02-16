@@ -1,7 +1,7 @@
 Before implementing a new feature or fixing a bug, please read the following guidelines.
 
 # Basic Guidelines
-Before you start, learn how to Set Up the Development Environment. Pull requests should target the 3d-viewer-siam branch. Please create a separate pull request for every feature or bug fix.
+Before you start, learn how to Set Up the Development Environment. Pull requests should target the master branch. Please create a separate pull request for every feature or bug fix.
 # Bug Fixing Guidelines
 It's recommended to create an issue before fixing a bug, so it can be discussed what is the best way to fix it.
 # Feature Development Guidelines
