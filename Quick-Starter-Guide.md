@@ -85,6 +85,14 @@ threejs/resources/models
 </tr>
 
 <tr>
+<td>defaultbg</td>
+<td>Default background color</td>
+<td> True</td>
+<td>'skyblue'</td>
+<td>'red'</td>
+</tr>
+
+<tr>
 <td>rotation</td>
 <td>Enable/disable auto rotation</td>
 <td> True</td>
@@ -106,62 +114,6 @@ threejs/resources/models
 <td> False</td>
 <td>0</td>
 <td>0</td>
-</tr>
-
-<tr>
-<td>zoom</td>
-<td>Enable/disable Zoom</td>
-<td> True</td>
-<td>true</td>
-<td>false</td>
-</tr>
-
-<tr>
-<td>zoomMax</td>
-<td>Default Maximum zoom limit</td>
-<td> False</td>
-<td>50</td>
-<td>100</td>
-</tr>
-
-<tr>
-<td>zoomMin</td>
-<td>Default minimum zoom limit</td>
-<td> False</td>
-<td>0</td>
-<td>-10</td>
-</tr>
-
-<tr>
-<td>zoomMin</td>
-<td>Default minimum zoom limit</td>
-<td> False</td>
-<td>0</td>
-<td>-10</td>
-</tr>
-
-<tr>
-<td>defaultbg</td>
-<td>Default background color</td>
-<td> True</td>
-<td>'skyblue'</td>
-<td>'red'</td>
-</tr>
-
-<tr>
-<td>bgColor</td>
-<td>A list for the plane background color.</td>
-<td> False</td>
-<td>['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"]</td>
-<td>['black', "pink", "#8B9298", "#3888FD", "red", "#FFC107"]</td>
-</tr>
-
-<tr>
-<td>bgTexture</td>
-<td>A list for the texture background color</td>
-<td> False</td>
-<td>Object List</td>
-<td>Object List</td>
 </tr>
 
 <tr>
@@ -213,7 +165,7 @@ threejs/resources/models
 </tr>
 
 <tr>
-<td>rotationBottonLimitMin</td>
+<td>rotationBottomLimitMin</td>
 <td>HTML range Bottom limit Minimum value</td>
 <td> False</td>
 <td>0</td>
@@ -221,7 +173,7 @@ threejs/resources/models
 </tr>
 
 <tr>
-<td>rotationBottonLimitMax</td>
+<td>rotationBottomLimitMax</td>
 <td>HTML range Bottom limit Maximum value</td>
 <td> False</td>
 <td>1.6</td>
@@ -245,12 +197,37 @@ threejs/resources/models
 </tr>
 
 <tr>
-<td>rotationBottonLimitDefaultValue</td>
+<td>rotationBottomLimitDefaultValue</td>
 <td>Default value for bottom Limite</td>
 <td> False</td>
 <td>0</td>
 <td>0</td>
 </tr>
+
+<tr>
+<td>zoom</td>
+<td>Enable/disable Zoom</td>
+<td> True</td>
+<td>true</td>
+<td>false</td>
+</tr>
+
+<tr>
+<td>zoomMax</td>
+<td>Default Maximum zoom limit</td>
+<td> False</td>
+<td>50</td>
+<td>100</td>
+</tr>
+
+<tr>
+<td>zoomMin</td>
+<td>Default minimum zoom limit</td>
+<td> False</td>
+<td>0</td>
+<td>-10</td>
+</tr>
+
 
 <tr>
 <td>zoomInMin</td>
@@ -315,6 +292,27 @@ threejs/resources/models
 <td>50</td>
 <td>40</td>
 </tr>
+
+<tr>
+<td>bgColor</td>
+<td>A list for the plane background color.</td>
+<td> False</td>
+<td>['skyblue', "#D14250", "#8B9298", "#3888FD", "#198754", "#FFC107"]</td>
+<td>['black', "pink", "#8B9298", "#3888FD", "red", "#FFC107"]</td>
+</tr>
+
+<tr>
+<td>bgTexture</td>
+<td>A list for the texture background color</td>
+<td> False</td>
+<td>Object List</td>
+<td>Object List</td>
+</tr>
+
+
+
+
+
 
 </table>
 
