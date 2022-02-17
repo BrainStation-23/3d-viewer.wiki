@@ -9,9 +9,17 @@ Get Start with index.html and create a div with id name bs_3D_viewer_root in whe
 <div id="bs_3D_viewer_root"></div>
 ```
 
-### Step 2 :- Embed helper function
+### Step 2 :- Add Es module script
 
-Then you have to create an importmap script with three.module.js CDN before ending body tag.
+Then you have to add an Es module script tag.
+
+```js
+<script async src="https://ga.jspm.io/npm:es-module-shims@0.10.1/dist/es-module-shims.min.js"></script>
+```
+
+### Step 3 :- Embed helper function
+
+Then you have to add an importmap script with three.module.js CDN before ending body tag.
 
 ```js
 <script type="importmap">
@@ -23,7 +31,7 @@ Then you have to create an importmap script with three.module.js CDN before endi
 </script>
 ```
 
-### Step 3 :- Add controller object
+### Step 4 :- Add controller object
 Then you need a controller object named mainControllerValue which can help you to control every function’s value.
 
 ```js
@@ -38,7 +46,7 @@ Then you need a controller object named mainControllerValue which can help you t
 
 </script>
 ```
-### Step 4 :- Add main script file.
+### Step 5 :- Add main script file.
 Then you need to add the main script file. With the proper source. Like:
 ```js
 <script type="module" src="https://cdn.jsdelivr.net/gh/moshiuzzaman/CDN@master/three.min.0.2.js"></script>
@@ -308,9 +316,6 @@ threejs/resources/models
 <td>Object List</td>
 <td>Object List</td>
 </tr>
-
-
-
 
 
 
